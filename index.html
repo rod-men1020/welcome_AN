@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programación 4 — Bienvenida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <p class="etiqueta">UNIVERSIDAD GALILEO</p>
+    <h1>Programación 4</h1>
+    <p class="subtitulo">Del primer HTML a tu propia API — 18 semanas de desarrollo web</p>
+  </header>
+
+  <nav>
+    <a href="#bienvenida">Bienvenida</a>
+    <a href="#bloques">Contenido</a>
+    <a href="#evaluacion">Evaluación</a>
+    <a href="#recursos">Recursos</a>
+  </nav>
+
+  <main>
+
+    <section id="bienvenida">
+      <h2>¡Bienvenido(a) al curso!</h2>
+      <p>
+        En este curso construirás, paso a paso, las bases del desarrollo web: desde tu primera página en HTML
+        hasta una API funcional conectada a una base de datos. No necesitas experiencia previa en web —
+        solo la lógica de programación que ya traes.
+      </p>
+      <button id="boton-inicio">Ver cómo está organizado el curso</button>
+      <p id="mensaje-inicio"></p>
+    </section>
+
+    <section id="bloques">
+      <h2>Los 3 bloques del curso</h2>
+      <div class="tarjetas">
+
+        <div class="tarjeta" data-detalle="HTML, CSS y Bootstrap. Construyes páginas bien estructuradas y con buen estilo visual, sin interactividad todavía.">
+          <span class="numero">01</span>
+          <h3>Frontend Estático</h3>
+          <p class="semanas">Semanas 1–6</p>
+          <p class="resumen">HTML · CSS · Bootstrap</p>
+        </div>
+
+        <div class="tarjeta" data-detalle="JavaScript, manipulación del DOM y una introducción a Node.js. Tus páginas cobran vida y responden a la interacción del usuario.">
+          <span class="numero">02</span>
+          <h3>Frontend Dinámico</h3>
+          <p class="semanas">Semanas 7–12</p>
+          <p class="resumen">JavaScript · DOM · intro Node.js</p>
+        </div>
+
+        <div class="tarjeta" data-detalle="MongoDB, consumo de APIs públicas y construcción de tu propia API REST. Conectas frontend y backend en un proyecto completo.">
+          <span class="numero">03</span>
+          <h3>Backend</h3>
+          <p class="semanas">Semanas 13–18</p>
+          <p class="resumen">MongoDB · APIs · REST</p>
+        </div>
+
+      </div>
+      <p class="tip">💡 Haz clic en cualquier tarjeta para ver más detalle</p>
+    </section>
+
+    <section id="evaluacion">
+      <h2>Evaluación</h2>
+      <div class="linea-tiempo">
+        <div class="punto">
+          <span class="circulo">S6</span>
+          <p>Primer parcial<br><small>Cierre del Bloque 1</small></p>
+        </div>
+        <div class="punto">
+          <span class="circulo">S12</span>
+          <p>Segundo parcial<br><small>Cierre del Bloque 2</small></p>
+        </div>
+        <div class="punto">
+          <span class="circulo">S17</span>
+          <p>Proyecto final<br><small>Presentación</small></p>
+        </div>
+        <div class="punto">
+          <span class="circulo">S18</span>
+          <p>Tercer parcial<br><small>Cierre del Bloque 3</small></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos">
+      <h2>Herramientas que usaremos</h2>
+      <ul class="lista-recursos">
+        <li>VS Code + extensión Live Server</li>
+        <li>GitHub y GitHub Pages</li>
+        <li>MDN Web Docs y W3Schools como referencia</li>
+        <li>MongoDB Atlas, Render / Railway (Bloque 3)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    Programación 4 · Universidad Galileo
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

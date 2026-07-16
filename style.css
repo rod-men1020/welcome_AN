@@ -1,0 +1,237 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Trebuchet MS', Verdana, sans-serif;
+  background-color: #F4FBFA;
+  color: #0B2E33;
+  line-height: 1.6;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-color: #022C2F;
+  color: #ffffff;
+  padding: 3rem 1.5rem 2.5rem;
+  text-align: center;
+}
+
+.etiqueta {
+  color: #02C39A;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.subtitulo {
+  color: #9FD8D0;
+  font-size: 1.1rem;
+}
+
+/* ---------- Nav ---------- */
+nav {
+  background-color: #028090;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0.9rem;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  color: #02C39A;
+}
+
+/* ---------- Main / Sections ---------- */
+main {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(2, 44, 47, 0.08);
+}
+
+section h2 {
+  color: #028090;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #E0F2F1;
+  padding-bottom: 0.5rem;
+}
+
+/* ---------- Bienvenida ---------- */
+button {
+  background-color: #02C39A;
+  color: #022C2F;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background-color: #00A896;
+}
+
+#mensaje-inicio {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #028090;
+}
+
+/* ---------- Tarjetas de bloques ---------- */
+.tarjetas {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  flex: 1;
+  min-width: 220px;
+  background-color: #E9F7F5;
+  border-radius: 10px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  border: 2px solid transparent;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+  background-color: #DCF2EF;
+}
+
+.tarjeta.activa {
+  border-color: #02C39A;
+  background-color: #DCF2EF;
+}
+
+.tarjeta .numero {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #02C39A;
+  margin-bottom: 0.4rem;
+}
+
+.tarjeta h3 {
+  margin-bottom: 0.3rem;
+  color: #022C2F;
+}
+
+.tarjeta .semanas {
+  font-size: 0.85rem;
+  color: #5A7D80;
+  margin-bottom: 0.5rem;
+}
+
+.tarjeta .resumen {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #028090;
+}
+
+.tarjeta .detalle {
+  display: none;
+  margin-top: 0.8rem;
+  font-size: 0.88rem;
+  color: #0B2E33;
+  border-top: 1px solid #C7E8E3;
+  padding-top: 0.8rem;
+}
+
+.tarjeta.activa .detalle {
+  display: block;
+}
+
+.tip {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: #5A7D80;
+  font-style: italic;
+}
+
+/* ---------- Línea de tiempo de evaluación ---------- */
+.linea-tiempo {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.punto {
+  flex: 1;
+  min-width: 140px;
+}
+
+.circulo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #028090;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 0.6rem;
+}
+
+.punto p {
+  font-size: 0.9rem;
+}
+
+.punto small {
+  color: #5A7D80;
+}
+
+/* ---------- Recursos ---------- */
+.lista-recursos {
+  list-style: none;
+}
+
+.lista-recursos li {
+  padding: 0.5rem 0;
+  padding-left: 1.6rem;
+  position: relative;
+}
+
+.lista-recursos li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #02C39A;
+  font-weight: bold;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #5A7D80;
+  font-size: 0.9rem;
+}
